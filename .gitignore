@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+venv/
+fastf1_cache/
+.streamlit/secrets.toml
+*.log
+.DS_Store
