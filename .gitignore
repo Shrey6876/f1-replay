@@ -1,10 +1,43 @@
+# ── Python ────────────────────────────────────────────
 __pycache__/
 *.py[cod]
+*$py.class
 *.pyo
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual Environments ─────────────────────────────
 .env
-.venv
+.venv/
 venv/
+ENV/
+
+# ── FastF1 Cache (large binary data) ─────────────────
 fastf1_cache/
+
+# ── Streamlit ─────────────────────────────────────────
 .streamlit/secrets.toml
-*.log
+
+# ── OS Generated ─────────────────────────────────────
 .DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── IDE ──────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Logs ─────────────────────────────────────────────
+*.log
+logs/
+
+# ── Docker ───────────────────────────────────────────
+docker-compose.override.yml
